@@ -1,6 +1,6 @@
 # Automated Data Analyser 
 
-## Automated Data Analysis and Report Generation
+### Automated Data Analysis and Report Generation
 
 An interactive Python-based data analysis application that automates data inspection, cleaning, exploratory data analysis (EDA), visualization, and report generation.
 
