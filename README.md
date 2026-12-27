@@ -8,7 +8,7 @@ The application helps users understand datasets quickly without performing every
 
 ---
 
-* Project Overview
+*#### Project Overview
 
 Automated Data Analyser V2 is designed to simplify and automate the data analysis process.
 
@@ -18,7 +18,7 @@ The application automatically processes datasets, identifies data quality issues
 
 ---
 
-* Key Features
+*#### Key Features
 
 - Dataset Upload: Supports CSV and Excel files.
 - Data Inspection: Understand dataset structure, columns, and data types.
@@ -33,7 +33,7 @@ The application automatically processes datasets, identifies data quality issues
 
 ---
 
-* Technologies Used
+*#### Technologies Used
 
 Technology| Purpose
 Python| Programming Language
