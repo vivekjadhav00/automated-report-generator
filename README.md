@@ -122,7 +122,7 @@ Provides downloadable report options for exporting analytical results.
 
 9. Visualization Report
 
-"Visualization Report" (screenshots/09_visualization_report.png)
+![Visualization Report](screenshots/09_visualization_report.png)
 
 Presents graphical analysis of the dataset through multiple visualizations.
 
