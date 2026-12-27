@@ -76,103 +76,101 @@ The main dashboard provides an interactive interface for uploading datasets and 
 
 
 2. Dataset Overview
-
-![Dataset Overview](screenshots/02_dataset_overview.png)
-
-Displays the uploaded dataset's structure, including:
+   Displays the uploaded dataset's structure, including:
 
 - Total rows and columns.
 - Column names.
 - Data types.
 - Dataset overview.
+
+![Dataset Overview](screenshots/02_dataset_overview.png)
+
 .
 
 
 3. Data Quality Analysis
 
-![Data Quality](screenshots/03_data_quality.png)
-
 Identifies potential data quality issues, including missing values and duplicate records.
+![Data Quality](screenshots/03_data_quality.png)
 .
 
 
 4. Categorical Analysis
 
+Analyzes categorical variables to understand unique values, frequency distributions, and category-level patterns.
 ![Categorical Analysis](screenshots/04_categorical_analysis.png)
 
-Analyzes categorical variables to understand unique values, frequency distributions, and category-level patterns.
 .
 
 
 5. Correlation Analysis
 
+Uses a correlation matrix and heatmap to examine relationships between numerical variables.
 ![Correlation Analysis](screenshots/05_correlation_analysis.png)
 
-Uses a correlation matrix and heatmap to examine relationships between numerical variables.
 .
 
 
 6. Interactive Visualizations
 
+Displays interactive charts and graphical representations to make dataset patterns easier to understand.
 ![Interactive Visualizations](screenshots/06_interactive_visualizations.png)
 
-Displays interactive charts and graphical representations to make dataset patterns easier to understand.
 .
 
 
 7. Automated Insights
 
-![Automated Insights](screenshots/07_automated_insights.png)
-
 Generates observations from the analyzed dataset to highlight useful patterns and findings.
+![Automated Insights](screenshots/07_automated_insights.png)
 .
 
 
 8. Report Download Dashboard
 
+Provides downloadable report options for exporting analytical results.
 ![Report Download Dashboard](screenshots/08_report_download_dashboard.png)
 
-Provides downloadable report options for exporting analytical results.
 .
 
 
 9. Visualization Report
 
+Presents graphical analysis of the dataset through multiple visualizations.
 ![Visualization Report](screenshots/09_visualization_report.png)
 
-Presents graphical analysis of the dataset through multiple visualizations.
 .
 
 
 10. Categorical Visualization Report
 
+Provides visual analysis of categorical variables and their distributions.
 ![Categorical Visualization Report](screenshots/10_categorical_visual_report.png)
 
-Provides visual analysis of categorical variables and their distributions.
 .
 
 
 11. Automated PDF Report
 
+Demonstrates the generated PDF report containing structured analytical information and visualizations.
 ![PDF Report](screenshots/11_pdf_report.png)
 
-Demonstrates the generated PDF report containing structured analytical information and visualizations.
 .
 
 
 12. Insights in Generated Report
 
+Displays automatically generated analytical observations within the report.
 ![Report Insights](screenshots/12_insight_in_report.png)
 
-Displays automatically generated analytical observations within the report.
 .
 
 
 13. Excel Report
 
+Demonstrates the downloadable Excel report containing organized analytical results for further inspection.
 ![Excel Report](screenshots/13_excel_report.png)
 
-Demonstrates the downloadable Excel report containing organized analytical results for further inspection.
 
 ---
 
