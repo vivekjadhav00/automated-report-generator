@@ -186,11 +186,11 @@ Prerequisites
 
 1. Clone the Repository
 
-git clone https://github.com/vivekjadhav00/automated-data-analyser-v2.git
+git clone https://github.com/vivekjadhav00/automated-report-generator.git
 
 2. Navigate to Project Directory
 
-cd automated-data-analyser-v2
+cd automated-report-generator
 
 3. Install Dependencies
 
