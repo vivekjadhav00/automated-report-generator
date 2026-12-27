@@ -73,6 +73,7 @@ The following screenshots demonstrate the application's interface, analytical ca
 
 The main dashboard provides an interactive interface for uploading datasets and accessing the application's analytical features.
 
+
 2. Dataset Overview
 
 ![Dataset Overview](screenshots/02_dataset_overview.png)
