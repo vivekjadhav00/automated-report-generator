@@ -10,7 +10,7 @@ The application helps users understand datasets quickly without performing every
 
 #### Project Overview
 
-Automated Data Analyser V2 is designed to simplify and automate the data analysis process.
+Automated Report Generator is designed to simplify and automate the data analysis process.
 
 Users can upload CSV or Excel datasets and perform multiple analytical operations through an interactive Streamlit interface.
 
