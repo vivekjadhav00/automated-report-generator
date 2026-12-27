@@ -69,9 +69,9 @@ The following screenshots demonstrate the application's interface, analytical ca
 
 1. Main Dashboard
 
-![Dashboard](screenshots/01_dashboard.png)
-
 The main dashboard provides an interactive interface for uploading datasets and accessing the application's analytical features.
+
+![Dashboard](screenshots/01_dashboard.png)
 .
 
 
