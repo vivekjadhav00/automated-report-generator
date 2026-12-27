@@ -8,7 +8,7 @@ The application helps users understand datasets quickly without performing every
 
 ---
 
-*#### Project Overview
+#### Project Overview
 
 Automated Data Analyser V2 is designed to simplify and automate the data analysis process.
 
@@ -18,7 +18,7 @@ The application automatically processes datasets, identifies data quality issues
 
 ---
 
-*#### Key Features
+#### Key Features
 
 - Dataset Upload: Supports CSV and Excel files.
 - Data Inspection: Understand dataset structure, columns, and data types.
@@ -33,7 +33,7 @@ The application automatically processes datasets, identifies data quality issues
 
 ---
 
-*#### Technologies Used
+#### Technologies Used
 
 Technology| Purpose
 Python| Programming Language
@@ -48,7 +48,7 @@ OpenPyXL| Excel File Handling
 
 ---
 
-* Project Workflow
+#### Project Workflow
 
 1. Upload CSV or Excel dataset.
 2. Inspect dataset structure.
@@ -63,7 +63,7 @@ OpenPyXL| Excel File Handling
 
 
 
-* Application Screenshots & Feature Demonstration
+#### Application Screenshots & Feature Demonstration
 
 The following screenshots demonstrate the application's interface, analytical capabilities, visualizations, and automated reporting features.
 
@@ -152,7 +152,7 @@ Demonstrates the downloadable Excel report containing organized analytical resul
 
 ---
 
-* Installation and Setup
+#### Installation and Setup
 
 Follow these steps to run the project on your local machine.
 
@@ -188,7 +188,7 @@ Upload a CSV or Excel dataset and start automated data analysis.
 
 ---
 
-👨‍💻 Developer
+### Developer
 
 Vivek Jadhav
 
